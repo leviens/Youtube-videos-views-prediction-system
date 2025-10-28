@@ -1,5 +1,6 @@
 # Youtube-videos-views-prediction-system
 Trained models to predict a YouTube video’s view count given textual input and results of previous videos.
+Results show that incorporating textual data clearly improves the models performance (0.9 log-MAE to 0.65 log-MAE on validation set).
 
 The project consists of 5 Python notebooks.
 Descriptions and Online_youtube are made to be downloadable and usable directly, as they download material from Google Drive.
